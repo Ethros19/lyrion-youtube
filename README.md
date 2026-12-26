@@ -39,6 +39,13 @@ It appears under **My Apps → YouTube Direct**. The first video you play (or th
 *Install yt-dlp now* button in the plugin's settings) downloads yt-dlp
 (about 35-40 MB).
 
+## Support
+
+Questions, feedback and bug reports are welcome in the
+[Lyrion forum thread](https://forums.lyrion.org/forum/user-forums/3rd-party-software/1848195-announce-youtube-direct-beta-youtube-audio-with-sponsorblock-skipping-lms-8-0)
+or as a [GitHub issue](https://github.com/Ethros19/lyrion-youtube/issues).
+Please include your Lyrion version, platform and the video link.
+
 ## How skipping works
 
 YouTube's own ads never reach this plugin: yt-dlp fetches the video's audio
