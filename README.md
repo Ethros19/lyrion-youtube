@@ -16,12 +16,12 @@ the non-music parts of music videos are cut out of the audio as you listen.
 - **No shell access needed**: it downloads its own copy of
   [yt-dlp](https://github.com/yt-dlp/yt-dlp) into Lyrion's cache folder and
   updates it daily, so it keeps working when YouTube changes things
-- **Small download**: the plugin zip is about 2 MB (yt-dlp is fetched on first
+- **Small download**: the plugin zip is about 3 MB (yt-dlp is fetched on first
   use, only the build for your machine, instead of bundling every platform)
 - **API key optional**: without one, search and browsing go through yt-dlp
 
 Built for Lyrion 9.0 servers that can't be upgraded; it targets Lyrion 8.0 and
-newer. Tested on 9.0.0 (ARM64 and x86_64).
+newer. Tested on 8.5.2, 9.1.2 and 9.2.0 (ARM64), and 9.0.0 (ARM64 and x86_64).
 
 ## Install
 
